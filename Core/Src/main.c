@@ -20,7 +20,7 @@
 #include "main.h"
 #include "spi.h"
 #include "gpio.h"
-
+#include "delay.h"
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "LCD.h"
