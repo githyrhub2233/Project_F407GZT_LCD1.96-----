@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp
+"project_f407gzt_tem\startup_stm32f407xx.o"
+"project_f407gzt_tem\lcd.o"
+"project_f407gzt_tem\main.o"
+"project_f407gzt_tem\gpio.o"
+"project_f407gzt_tem\spi.o"
+"project_f407gzt_tem\stm32f4xx_it.o"
+"project_f407gzt_tem\stm32f4xx_hal_msp.o"
+"project_f407gzt_tem\stm32f4xx_hal_spi.o"
+"project_f407gzt_tem\stm32f4xx_hal_rcc.o"
+"project_f407gzt_tem\stm32f4xx_hal_rcc_ex.o"
+"project_f407gzt_tem\stm32f4xx_hal_flash.o"
+"project_f407gzt_tem\stm32f4xx_hal_flash_ex.o"
+"project_f407gzt_tem\stm32f4xx_hal_flash_ramfunc.o"
+"project_f407gzt_tem\stm32f4xx_hal_gpio.o"
+"project_f407gzt_tem\stm32f4xx_hal_dma_ex.o"
+"project_f407gzt_tem\stm32f4xx_hal_dma.o"
+"project_f407gzt_tem\stm32f4xx_hal_pwr.o"
+"project_f407gzt_tem\stm32f4xx_hal_pwr_ex.o"
+"project_f407gzt_tem\stm32f4xx_hal_cortex.o"
+"project_f407gzt_tem\stm32f4xx_hal.o"
+"project_f407gzt_tem\stm32f4xx_hal_exti.o"
+"project_f407gzt_tem\system_stm32f4xx.o"
+--strict --scatter "Project_F407GZT_Tem\Project_F407GZT_Tem.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Project_F407GZT_Tem.map" -o Project_F407GZT_Tem\Project_F407GZT_Tem.axf

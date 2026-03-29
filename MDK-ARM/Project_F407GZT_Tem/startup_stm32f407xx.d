@@ -1,0 +1,1 @@
+project_f407gzt_tem\startup_stm32f407xx.o: startup_stm32f407xx.s
